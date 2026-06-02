@@ -1,0 +1,6 @@
+{
+  "name": "Imãs de Crochê",
+  "description": "Plataforma no estilo Netflix para aprender tudo sobre imãs de crochê duráveis, fáceis de fazer e ideais para venda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
